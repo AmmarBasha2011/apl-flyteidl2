@@ -1,20 +1,20 @@
 {
-  "name": "flyteidl2",
-  "package": "flyteidl2",
-  "version": "1.0.0",
-  "title": "مكتبة flyteidl2 — مكتبة buf للغة APL للغة APL",
-  "description": "مكتبة buf للغة APL. كلمات عربية للغة APL تلف حزمة buf.",
-  "entry": "flyteidl2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flyteidl2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flyteidl2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flyteidl2"
+ "name": "flyteidl2",
+ "package": "flyteidl2",
+ "version": "1.0.0",
+ "title": "مكتبة flyteidl2 للغة APL",
+ "description": "مكتبة buf للغة APL. كلمات عربية للغة APL تلف حزمة buf.",
+ "entry": "flyteidl2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flyteidl2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flyteidl2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flyteidl2"
 }
