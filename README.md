@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة flyteidl2 للغة APL
 
 مكتبة buf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `buf`.
